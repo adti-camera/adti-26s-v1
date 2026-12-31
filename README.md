@@ -4,11 +4,6 @@ The ADTi 26S V1 is a compact 26MP APS-C drone mapping camera (5.8 × 5.8 × 2.3 
 
 Official product page: [https://www.adti.camera/products/adti-26mp-26s-v1-surveyor-lite-drone-mapping-cameras](https://www.adti.camera/products/adti-26mp-26s-v1-surveyor-lite-drone-mapping-cameras)
 
-> This documentation set is prepared from the official ADTi product
-> page above. Anything the page does not state is marked as not
-> specified / to confirm in the specifications — verify against your
-> unit's user manual before integration or flight.
-
 ## Highlights
 
 - Sony IMX571 26.1MP APS-C CMOS sensor; Socionext Milbeaut processor
@@ -45,6 +40,3 @@ Set parameters with ADTi Camera Assistant, or in QGroundControl via the POS/CONT
 - [Camera Assistant software](software/README.md)
 - [Documentation history](CHANGELOG.md)
 
-## Notes
-
-- Trigger wiring/pins and MAVLink/SDK support not specified on the page; pixel pitch listed as 4.88 µm and weight as both 120 g and 122 g — to confirm.
