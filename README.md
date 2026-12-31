@@ -28,6 +28,14 @@ supply or the aircraft power system. Recommended shutter interval:
 
 Direct geotagging on the 26S V1 is optional and requires the external POS&CTRL module (official product page). Without it, use the built-in hot-shoe output with a PPK workflow.
 
+## Trigger and parameter settings
+
+- PWM triggering via an ADTi PWM module
+- GPIO triggering directly from the flight controller
+- MAVLink control and triggering via the ADTi POS/CONTROL module
+
+Set parameters with ADTi Camera Assistant, or in QGroundControl via the POS/CONTROL module.
+
 ## Documentation
 
 - [Specifications](specifications/adti-26s-v1-specifications.md)
